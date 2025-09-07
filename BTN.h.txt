@@ -1,0 +1,13 @@
+#ifndef BTN_H
+#define BTN_H
+
+class BTN {
+public:
+  int id;
+  float value;
+
+  BTNData(int i, float v);
+  void print();
+};
+
+#endif
